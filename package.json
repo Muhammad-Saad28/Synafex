@@ -1,0 +1,19 @@
+{
+  "name": "synafex",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Synafex omnichannel CRM and automation SaaS platform.",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "build:backend": "npm --prefix backend run build",
+    "typecheck:frontend": "npm --prefix frontend run typecheck",
+    "typecheck:backend": "npm --prefix backend run typecheck",
+    "lint:frontend": "npm --prefix frontend run lint",
+    "lint:backend": "npm --prefix backend run lint"
+  },
+  "engines": {
+    "node": ">=20.11.0"
+  }
+}
